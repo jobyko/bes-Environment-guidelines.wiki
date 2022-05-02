@@ -10,7 +10,7 @@
 
  
 
-## Demo an environments/playbooks
+## Demo an environments
 
 ###  Various type of environments
 
