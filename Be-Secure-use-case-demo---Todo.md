@@ -1,5 +1,6 @@
-## Substrate - oah-bes-vm (single vm)
+## Substrate 
 
+oah-bes-vm (single vm)
 
 ## Additional environments
 
@@ -15,8 +16,6 @@ bes_O31E_lab_dashboard_ce
 
 Hygieia
 
-
-
 ### Environment for Red teaming & Blue teaming activities 
 
 This environment used for installing tools necessary for red teaming and blue teaming activities.
@@ -31,6 +30,8 @@ SonarQube
 
 ### Environment for Repo scan and fuzzing
 
+Environment designed to install tools for performing repository scan and fuzzing.
+
 **Environment name**
 
 bes_O31E_lab_assessment_ce
@@ -42,17 +43,63 @@ OSS-Fuzz
 
 ### Environment for preparing vulnerability assessment report and generating patches
 
+Environment for automated preparation of Reports and publishing Patches to the dashboard
+
 **Environment name**
 
 bes_O31E_lab_report_ce
 
 **Tool composition**
 
+TBD
 
 ## Additional roles
 
+### Role for installing Hygieia
+
+**Role name**
+
+ansible-role-bes-hygieia 
+
+**Description**
+
+The role used to install hygieia using the environment, _bes_O31E_lab_dashboard_ce_
+
+### Role for installing SonarQube
+
+**Role name**
+
+ansible-role-bes-sonarqube
+
+**Description**
+
+The role used to install SonarQube using the environment, _bes_O31E_lab_secTest_ce_
+
+### Role for installing OSS-Fuzz
+
+**Role name**
+
+ansible-role-bes-oss-fuzz
+
+**Description**
+
+The role used to install OSS-Fuzz using the environment, _bes_O31E_lab_assessment_ce_
+
+
 
 ## Additional playbooks
+
+### Playbook for publishing report
+
+Playbook contains instruction  to generate a vulnerability report from the output of fuzzing
+
+**Playbook name**
+
+besman-generate-oss-fuzz-report-playbook
+
+**Interaction**
+
+Manual
 
 
 
