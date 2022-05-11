@@ -1,4 +1,3 @@
-# O31E Lab in a box demo
 
 ## Infra for Dashboard ( Setting up Lighthouse)
 
