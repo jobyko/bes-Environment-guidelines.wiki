@@ -1,5 +1,26 @@
 # O31E Lab in a box demo
 
+## Infra for Dashboard ( Setting up Lighthouse)
+
+### Dashboard Infra composition:
+
+1. Substrate 
+
+Single VM (OAH-BES-VM)
+
+2. Ansible Roles: 
+
+ansible role for Hygieia
+
+ansible role for chrome
+
+3. Environments: 
+
+bes_O31E_lab_dashboard_ce
+
+4. Playbook 
+
+
 ## Substrate 
 
 oah-bes-vm (single vm)
