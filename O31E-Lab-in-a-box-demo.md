@@ -1,6 +1,8 @@
 
 ## Infra for Dashboard ( Setting up Lighthouse)
 
+This environment used to set up dashboard to preview the vulnerability assessment report as well as the patches available. 
+
 ### Dashboard Infra composition:
 
 1. Substrate 
@@ -29,6 +31,8 @@ bes_O31E_lab_dashboard_ce
 
 ## Infra for setting up Red teaming & Blue teaming
 
+This environment used for installing tools necessary for red teaming and blue teaming activities.
+
 ### Red teaming & Blue teaming infra composition
 
 1. Substrate 
@@ -56,108 +60,55 @@ bes_O31E_lab_secTest_ce
 * Creation of playbooks
 
 
-## Substrate 
-
-oah-bes-vm (single vm)
-
-## Additional environments
-
-### Environment for setting up dashboard
-
-This environment used to set up dashboard to preview the vulnerability assessment report as well as the patches available. 
-
-**Environment name**
-
-bes_O31E_lab_dashboard_ce
-
-**Tool composition**
-
-Hygieia
-
-### Environment for Red teaming & Blue teaming activities 
-
-This environment used for installing tools necessary for red teaming and blue teaming activities.
-   
-**Environment name**
-
-bes_O31E_lab_secTest_ce
-
-**Tool composition**
-
-SonarQube
-
-### Environment for Repo scan and fuzzing
+## Infra for open source Repo Scan 
 
 Environment designed to install tools for performing repository scan and fuzzing.
 
-**Environment name**
+### Open Source Repo Scan Infra composition:
+
+1. Substrate 
+
+Single VM (OAH-BES-VM)
+
+2. Ansible Roles: 
+
+ansible role for OSS-Fuzz
+
+3. Environments: 
 
 bes_O31E_lab_assessment_ce
 
-**Tool composition**
+4. Playbook 
 
-OSS-Fuzz
+### TO DO List
+
+* Confirmation and creation of substrate
+* Identification of s/w to be bundled into the Dashboard environment
+* Creation of ansible roles for the s/w to be installed in the Red teaming environment and Blue teaming environment
+* Identification of playbooks
+* Creation of playbooks
 
 
-### Environment for preparing vulnerability assessment report and generating patches
+## Infra for Reporting & Patches
 
 Environment for automated preparation of Reports and publishing Patches to the dashboard
 
-**Environment name**
+### Infra composition for Reporting & Patches :
 
-bes_O31E_lab_report_ce
+1. Substrate 
 
-**Tool composition**
+Single VM (OAH-BES-VM)
+
+2. Ansible Roles: 
 
 TBD
 
-## Additional roles
+3. Environments: 
 
-### Role for installing Hygieia
+bes_O31E_lab_report_ce
 
-**Role name**
+4. Playbook 
 
-ansible-role-bes-hygieia 
+### TO DO List
 
-**Description**
-
-The role used to install hygieia using the environment, _bes_O31E_lab_dashboard_ce_
-
-### Role for installing SonarQube
-
-**Role name**
-
-ansible-role-bes-sonarqube
-
-**Description**
-
-The role used to install SonarQube using the environment, _bes_O31E_lab_secTest_ce_
-
-### Role for installing OSS-Fuzz
-
-**Role name**
-
-ansible-role-bes-oss-fuzz
-
-**Description**
-
-The role used to install OSS-Fuzz using the environment, _bes_O31E_lab_assessment_ce_
-
-
-
-## Additional playbooks
-
-### Playbook for publishing report
-
-Playbook contains instruction  to generate a vulnerability report from the output of fuzzing
-
-**Playbook name**
-
-besman-generate-oss-fuzz-report-playbook
-
-**Interaction**
-
-Manual
-
-
-
+TBD
